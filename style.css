@@ -40,6 +40,14 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 490; letter-spacing: -.025e
 h2 { font-size: clamp(2.35rem, 3.8vw, 3.6rem) }
 h3 { font-size: 1.45rem; line-height: 1.18; letter-spacing: -.03em }
 p { margin: 0 0 1em }
+p:not(.eyebrow), blockquote {
+  text-align: justify;
+  text-wrap: pretty;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}
+.quotes blockquote, .volunteer p { text-align-last: center }
 h2 + p { margin-top: 1.3em }
 .wrap { width: min(86%, 1240px); margin-inline: auto }
 .spaced { padding-block: clamp(72px, 8vw, 124px) }
@@ -82,7 +90,8 @@ main { overflow-x: clip }
 h1 { font-size: clamp(3.75rem, 6.35vw, 5.95rem); line-height: 1.035; font-weight: 485; letter-spacing: -.025em; word-spacing: .035em }
 h1 em { font-weight: 445; position: relative; color: #8251ab }
 h1 em svg { width: 103%; height: .27em; position: absolute; bottom: -.115em; left: -1%; fill: #ffcf69 }
-.tagline { text-wrap: balance; font-size: clamp(1.13rem, 1.46vw, 1.36rem); line-height: 1.65; max-width: min(23em, 90%); margin: 1.75em 0 1.65em; color: #50485a }
+.tagline { font-size: clamp(1.13rem, 1.46vw, 1.36rem); line-height: 1.65; max-width: min(20em, 90%); margin: 1.75em 0 1.65em; color: #50485a }
+.intro .tagline { max-width: 16em; -webkit-hyphens: none; hyphens: none }
 .portrait { position: relative; aspect-ratio: 1.23; width: 100%; isolation: isolate }
 .hero-photo, .portrait::before { width: 100%; height: 100%; object-fit: cover; clip-path: url(#organic) }
 .portrait::before { position: absolute; content: ""; z-index: -1; background: #e7dcf3; transform: translate(2%,3%) rotate(16deg) }
@@ -108,7 +117,7 @@ article img { width: 100%; aspect-ratio: 1.49; object-fit: cover }
 .planned { color: #855811; background: #fff1ce }
 .paused { color: #6a5386; background: var(--lavender) }
 details { margin-top: auto; width: 100% }
-article p { margin-top: .75em }
+article p { margin-top: .75em; hyphenate-limit-chars: 6 2 3 }
 summary, details a, .copy { color: var(--purple); font-weight: 670 }
 summary { display: flex; align-items: center; justify-content: space-between; list-style: none; padding-block: 5px }
 summary::-webkit-details-marker { display: none }
@@ -153,7 +162,7 @@ footer .brand { font-size: 1.2rem }
   .intro { padding-left: 0 }
   .hero .button { font-size: .94rem; padding: 15px 18px }
   .actions { gap: 12px }
-  .card-copy { padding: 18px }
+  .card-copy { padding: 18px clamp(12px, 5vw - 37px, 18px) }
   .branch { right: -5% }
   .loop { left: clamp(-8%, 438px - 43vw, 2%) }
   .topbar .brand { font-size: 1.23rem; gap: 3px }
@@ -190,14 +199,13 @@ footer .brand { font-size: 1.2rem }
   .intro, .voices { text-align: center }
   .eyebrow, .hero .actions { justify-content: center }
   h1 { font-size: clamp(3.15rem, 11vw, 4.7rem) }
-  .tagline { max-width: 25em; font-size: 1.08rem; margin: 1.55em auto }
+  .tagline { max-width: 20em; font-size: 1.08rem; margin: 1.55em auto; text-align-last: center }
   .loop { left: -8% }
   .portrait { width: 89%; max-width: 500px; aspect-ratio: 1.25 }
   .hero .button { font-size: .97rem; padding: 15px 18px }
   .mission, .quotes { grid-template-columns: 1fr; gap: 45px }
   .mission-image { width: 80%; max-width: 360px; margin: auto }
   .mission, .contact h2 { text-align: center }
-  .mission p:not(.eyebrow) { text-align: left }
   .quotes { max-width: 520px; margin-inline: auto }
   .contact .wrap > div { text-align: center }
   .workshops { padding-top: 25px }
