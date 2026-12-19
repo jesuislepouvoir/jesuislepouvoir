@@ -124,9 +124,9 @@ details { margin-top: auto; width: 100% }
   line-height: 1.5;
 }
 .card-copy p { margin-top: .75em }
-.card-copy > p { text-wrap: balance }
+.card-copy > p { margin-top: .375em; text-wrap: balance }
 @media (min-width: 591px) {
-  .card-copy h3 { min-height: 2lh }
+  .card-copy h3 { display: flex; align-items: center; min-height: 2lh }
 }
 summary, details a, .copy { color: var(--purple); font-weight: 670 }
 summary { display: flex; align-items: center; justify-content: space-between; list-style: none; padding-block: 5px }
