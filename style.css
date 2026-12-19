@@ -177,7 +177,6 @@ footer .brand { font-size: 1.2rem }
   h1 { font-size: 6.5vw }
   .tagline { font-size: 1.05rem }
   .hero .button { font-size: .88rem; padding: 14px 13px; gap: 7px }
-  .portrait { aspect-ratio: 1.05 }
   .hero .outline svg { display: none }
   .loop { bottom: 1%; left: clamp(-7%, 372px - 46vw, 2%) }
   .cards { grid-template-columns: 1fr 1fr; gap: 24px }
