@@ -78,7 +78,7 @@ main { overflow-x: clip }
 .hero { display: grid; grid-template-columns: 48% 52%; align-items: center; padding-block: clamp(30px, 2.85vw, 48px) clamp(80px, 7.3vw, 110px) }
 .intro { position: relative; z-index: 1; padding-left: 1vw }
 .eyebrow { display: flex; align-items: center; gap: 12px; text-transform: uppercase; letter-spacing: .15em; font-weight: 720; font-size: .82rem; color: var(--purple); margin: 0 0 16px }
-.eyebrow svg { width: 36px; color: #dfa033 }
+.eyebrow img { width: 36px; aspect-ratio: 42 / 38; object-fit: cover }
 h1 { font-size: clamp(3.75rem, 6.35vw, 5.95rem); line-height: 1.035; font-weight: 485; letter-spacing: -.025em; word-spacing: .035em }
 h1 em { font-weight: 445; position: relative; color: #8251ab }
 h1 em svg { width: 103%; height: .27em; position: absolute; bottom: -.115em; left: -1%; fill: #ffcf69 }
@@ -215,7 +215,7 @@ footer .brand { font-size: 1.2rem }
   .toggle { margin: 0 0 0 2px }
   .join { font-size: .8rem; padding: 12px; gap: 6px }
   .eyebrow { font-size: .73rem; gap: 8px }
-  .eyebrow svg { width: 30px }
+  .eyebrow img { width: 30px }
   .hero { padding-block: 27px 77px }
   h1 { font-size: 12.65vw }
   .tagline { font-size: 1.04rem; line-height: 1.55 }
