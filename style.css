@@ -91,7 +91,7 @@ h1 { font-size: clamp(3.75rem, 6.35vw, 5.95rem); line-height: 1.035; font-weight
 h1 em { font-weight: 445; position: relative; color: #8251ab }
 h1 em svg { width: 103%; height: .27em; position: absolute; bottom: -.115em; left: -1%; fill: #ffcf69 }
 .tagline { font-size: clamp(1.13rem, 1.46vw, 1.36rem); line-height: 1.65; max-width: min(20em, 90%); margin: 1.75em 0 1.65em; color: #50485a }
-.intro .tagline { max-width: 16em; -webkit-hyphens: none; hyphens: none }
+.intro .tagline { max-width: 16em; line-height: 1.35; -webkit-hyphens: none; hyphens: none }
 .portrait { position: relative; aspect-ratio: 1.23; width: 100%; isolation: isolate }
 .hero-photo, .portrait::before { width: 100%; height: 100%; object-fit: cover; clip-path: url(#organic) }
 .portrait::before { position: absolute; content: ""; z-index: -1; background: #e7dcf3; transform: translate(2%,3%) rotate(16deg) }
