@@ -117,7 +117,17 @@ article img { width: 100%; aspect-ratio: 1.49; object-fit: cover }
 .planned { color: #855811; background: #fff1ce }
 .paused { color: #6a5386; background: var(--lavender) }
 details { margin-top: auto; width: 100% }
-article p { margin-top: .75em; hyphenate-limit-chars: 6 2 3 }
+.card-copy :is(p, blockquote) {
+  text-align: start;
+  -webkit-hyphens: manual;
+  hyphens: manual;
+  line-height: 1.5;
+}
+.card-copy p { margin-top: .75em }
+.card-copy > p { text-wrap: balance }
+@media (min-width: 591px) {
+  .card-copy h3 { min-height: 2lh }
+}
 summary, details a, .copy { color: var(--purple); font-weight: 670 }
 summary { display: flex; align-items: center; justify-content: space-between; list-style: none; padding-block: 5px }
 summary::-webkit-details-marker { display: none }
